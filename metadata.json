@@ -1,0 +1,5 @@
+{
+  "name": "Excel to Power BI Migration Hub",
+  "description": "A comprehensive tool to analyze Excel workbooks, convert formulas to DAX, and guide users through the professional migration process to Power BI using Gemini AI.",
+  "requestFramePermissions": []
+}
